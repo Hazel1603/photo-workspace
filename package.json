@@ -1,0 +1,28 @@
+{
+  "name": "photo-workspace",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:vite": "vite",
+    "dev:thumbs": "node scripts/thumbnailServer.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "dotenv-cli": "^11.0.0",
+    "heic2any": "^0.0.4",
+    "konva": "^10.3.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-konva": "^19.2.3"
+  },
+  "devDependencies": {
+    "vite": "^8.0.10"
+  }
+}
